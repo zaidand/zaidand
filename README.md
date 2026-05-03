@@ -5,6 +5,15 @@ Perkenalkan nama saya **Muhammad Zaidan**.<br>
 Saya seorang **Fullstack Web Developer.**<br>
  
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](www.linkedin.com/in/muhammad-zaidan-690172190)ku ya.
+
+## 🛠 Skills
+* HTML
+* CSS
+* Javascript
+* PHP
+* Laravel
+* Bootstrap
+* Git
  
 ### Github Statistic
 <p align="left">
